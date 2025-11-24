@@ -1,0 +1,10 @@
+@if( products.length > 0 ) {
+    <ul>
+        @for( product of products; track product.id) {
+            <li>
+                <a [routerLink]="['/products', product.id]"> {{product.name}} - {{product.price | currency: 'EUR'}} </a>
+            </li>
+        }
+    </ul>
+
+}
